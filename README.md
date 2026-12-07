@@ -12,16 +12,16 @@ This page shows what I build on my own: apps, automations, data and AI projects.
 
 ## Track record at Jubilé
 
-- 🏦 **Secured the ACPR licence** as a *société de financement* (regulated lender): led the whole application, from AML/CFT procedures to answers to the regulator, coordinating legal counsel, fund manager, servicer, valuer and depositary.
-- 📈 **Built and ran the sales machine** during 12 months as a broker for partner banks:
+- **Secured the ACPR licence** as a *société de financement* (regulated lender): led the whole application, from AML/CFT procedures to answers to the regulator, coordinating legal counsel, fund manager, servicer, valuer and depositary.
+- **Built and ran the sales machine** during 12 months as a broker for partner banks:
   - **15,700 leads** generated, **3,200** qualified
   - **850** loan files opened, **350** completed
   - **100** favourable bank opinions before valuation
   - **€10M+** in loans granted
   - **450 calls per week** on average
-- 💶 **Investor relations**: helped structure a securitisation fund and present it to institutional investors (Bpifrance, European Investment Bank).
-- 📊 **Reporting and decision support**: KPI reporting to founders and shareholders, and a neighbourhood-level property scoring model built on public data (INSEE, DVF) to inform credit decisions.
-- ⚙️ **Ops tooling**: deployed and migrated the Odoo CRM, automated workflows with Make and APIs, used generative AI for case analysis.
+- **Investor relations**: helped structure a securitisation fund and present it to institutional investors (Bpifrance, European Investment Bank).
+- **Reporting and decision support**: KPI reporting to founders and shareholders, and a neighbourhood-level property scoring model built on public data (INSEE, DVF) to inform credit decisions.
+- **Ops tooling**: deployed and migrated the Odoo CRM, automated workflows with Make and APIs, used generative AI for case analysis.
 
 ---
 
