@@ -30,7 +30,7 @@ This page shows what I build on my own: apps, automations, data and AI projects.
 | Project | What it does | Stack | Status |
 |---|---|---|---|
 | **[Personal budget dashboard](https://github.com/mathismrnd/budget-autopilot)** | Aggregates all my bank accounts automatically, categorises every transaction with rules and alerts me on the ambiguous ones so I can label them by hand | Enable Banking API · Google Apps Script · Google Sheets · Looker Studio | ✅ In daily use |
-| **[Website for a clinical nurse and therapist](https://www.garance-gribe-sexologue.com/)** | Full rebuild of an outdated site: every page rewritten, new pages, complete SEO overhaul. Patients learn about the practice and book appointments; organisations request training sessions. I also built her patient follow-up tools and designed her training programme. | Wix · SEO · Claude (site structure) | ✅ [Live](https://www.garance-gribe-sexologue.com/) |
+| **[Website for a clinical nurse and therapist](https://github.com/mathismrnd/therapist-website-rebuild)** | Turned an outdated one-page site into a full site with a complete SEO overhaul. Patients learn about the practice and book appointments; organisations find a priced training offer and send a request. I also automated her patient follow-up and designed her training programme. | Wix · SEO · Google Sheets · Apps Script · Claude (site structure) | ✅ [Live](https://www.garance-gribe-sexologue.com/) |
 | **More coming** | Automation and AI projects | | 🔜 |
 
 > All data shown in these repositories is synthetic or comes from open data. No real personal or banking data is ever published.
