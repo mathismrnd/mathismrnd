@@ -1,8 +1,8 @@
 # Mathis Morand
 
-**Chief of Staff · Founder Associate · Ops & AI · Paris**
+**Chief of Staff · Ops, data & AI · Paris**
 
-For 4+ years, I was the founders' right hand at **Jubilé**, a Paris fintech offering lifetime mortgages to homeowners aged 60+, regulated by the ACPR (the French banking supervisor). I owned the topics that usually fall between finance, compliance, data and operations, so the founders could focus on the business.
+For 4 years, I was the founders' right hand at **Jubilé**, a Paris credit fintech for seniors, regulated by the ACPR (the French banking supervisor). I led the licensing application, structured a securitisation fund and single-handedly built the company's data and CRM tooling. A lawyer by training with a background in finance and data, I turn a founder's vision into a roadmap and drive it with the teams through to results.
 
 This page shows what I build on my own: apps, automations, data and AI projects. Each one is documented like a business case: the problem, the approach, the stack and the result.
 
@@ -12,16 +12,16 @@ This page shows what I build on my own: apps, automations, data and AI projects.
 
 ## Track record at Jubilé
 
-- **Secured the ACPR licence** as a *société de financement* (regulated lender): led the whole application, from AML/CFT procedures to answers to the regulator, coordinating legal counsel, fund manager, servicer, valuer and depositary.
-- **Built and ran the sales machine** during 12 months as a broker for partner banks:
-  - **15,700 leads** generated, **3,200** qualified
+- **Secured the ACPR licence** as a *société de financement* (regulated lender): led the application end to end, designed the AML/CFT, PEP and asset-freeze procedures and managed the dialogue with the regulator through to approval.
+- **Structured a securitisation fund (FCT)** backed by lifetime mortgages, coordinating the asset manager, servicer, property valuer and depositary, and pitched it to private and institutional investors.
+- **12 months of brokerage for partner banks**:
+  - **15,700 leads** from Meta Ads and Google Ads campaigns, **3,200** qualified
   - **850** loan files opened, **350** completed
   - **100** favourable bank opinions before valuation
   - **€10M+** in loans granted
-  - **450 calls per week** on average
-- **Investor relations**: helped structure a securitisation fund and present it to institutional investors (Bpifrance, European Investment Bank).
-- **Reporting and decision support**: KPI reporting to founders and shareholders, and a neighbourhood-level property scoring model built on public data (INSEE, DVF) to inform credit decisions.
-- **Ops tooling**: deployed and migrated the Odoo CRM, automated workflows with Make and APIs, used generative AI for case analysis.
+- **Tools, AI and automation**: built the Odoo CRM, automated processes with Make and APIs, and integrated generative AI into customer relations and file analysis, absorbing **450 calls per week** on average.
+- **Data and decision support**: KPI reporting used by founders and shareholders to allocate headcount and budget, and a real-estate scoring model at IRIS level (DVF and INSEE open data) to justify credit decisions.
+- **Management**: ran a team of 2 FTEs plus interns and work-study students.
 
 ---
 
@@ -40,18 +40,18 @@ This page shows what I build on my own: apps, automations, data and AI projects.
 ## Background
 
 - **MBA in Management**, Grenoble Ecole de Management
-- **Master's in Corporate Law**, Université Grenoble Alpes · LLB exchange at Cardiff University
+- **MSc in Business Law (DEJCA)**, Université Grenoble Alpes · LLB exchange at Cardiff University
 - Previously **Legal Officer & DPO** at ING Luxembourg (GDPR, regulatory risk)
-- AMF certification · French (native), English (TOEIC 890), Spanish (B2/C1)
+- AMF certification (9/10) · French (native), English (fluent, TOEIC 890), Spanish (B2/C1)
 
 ---
 
 ## Toolbox
 
-**Ops and no-code**: Odoo · Make · Aircall · Google Workspace · Wix · WordPress
-**Data and automation**: Google Apps Script · Looker Studio · Python (Flask) · Postgres · REST APIs and webhooks · QGIS
-**Finance and compliance**: KPI reporting · credit analysis · securitisation · KYC / AML-CFT · GDPR
-**Currently learning**: advanced SQL · Power BI
+- **Ops and no-code**: Odoo · Make · Aircall · Google Workspace · Wix · WordPress
+- **Data and automation**: Google Apps Script · Looker Studio · Python (Flask) · Postgres · REST APIs and webhooks · QGIS
+- **Finance and compliance**: KPI reporting · credit analysis · securitisation · KYC / AML-CFT · GDPR
+- **Currently learning**: advanced SQL · Power BI
 
 ---
 
