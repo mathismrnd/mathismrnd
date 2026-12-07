@@ -29,7 +29,7 @@ This page shows what I build on my own: apps, automations, data and AI projects.
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
-| **Personal budget dashboard** | Aggregates all my bank accounts automatically, categorises every transaction with rules and alerts me on the ambiguous ones so I can label them by hand | Enable Banking API · Google Apps Script · Google Sheets · Looker Studio | ✅ In daily use |
+| **[Personal budget dashboard](https://github.com/mathismrnd/budget-autopilot)** | Aggregates all my bank accounts automatically, categorises every transaction with rules and alerts me on the ambiguous ones so I can label them by hand | Enable Banking API · Google Apps Script · Google Sheets · Looker Studio | ✅ In daily use |
 | **[Website for a clinical nurse and therapist](https://www.garance-gribe-sexologue.com/)** | Full rebuild of an outdated site: every page rewritten, new pages, complete SEO overhaul. Patients learn about the practice and book appointments; organisations request training sessions. I also built her patient follow-up tools and designed her training programme. | Wix · SEO · Claude (site structure) | ✅ [Live](https://www.garance-gribe-sexologue.com/) |
 | **More coming** | Automation and AI projects | | 🔜 |
 
